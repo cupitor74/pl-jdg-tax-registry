@@ -1,0 +1,66 @@
+name: Monitor Polish Tax Laws (ELI API)
+
+on:
+  schedule:
+    - cron: '0 7 * * *' # 08:00 CET (зимой) / 09:00 CEST (летом)
+  workflow_dispatch:    # Позволяет запустить вручную кнопкой Run workflow
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-eli:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check Sejm ELI API for act changes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const { execFileSync } = require("node:child_process");
+
+            const registry = JSON.parse(fs.readFileSync("tax-registry.json", "utf8"));
+            const registryDate = new Date(registry.updatedAt);
+
+            const acts = [
+              { label: "PIT (Ustawa o PIT)", path: "DU/2026/592" },
+              { label: "VAT (Ustawa o VAT)", path: "DU/2026/1263" },
+              { label: "ZUS (System ubezpieczeń)", path: "DU/2026/1474" },
+              { label: "Liniowy Health Cap 2027", path: "MP/2026/1163" },
+              { label: "CPN Fuel VAT 8%", path: "DU/2026/1288" }
+            ];
+
+            (async () => {
+              const updates = [];
+              for (const act of acts) {
+                const res = await fetch(`https://api.sejm.gov.pl/eli/acts/${act.path}`);
+                if (!res.ok) continue;
+                const meta = await res.json();
+                const changed = meta.changeDate ? new Date(meta.changeDate) : null;
+                if (changed && changed > registryDate) {
+                  updates.push(`- **${act.label}** (\`${act.path}\`): changeDate \`${meta.changeDate}\` — https://eli.gov.pl/api/acts/${act.path}`);
+                }
+              }
+
+              if (updates.length === 0) {
+                console.log("Новых изменений в отслеживаемых актах нет.");
+                return;
+              }
+
+              const title = `Обновление законодательства от ${new Date().toISOString().slice(0, 10)}`;
+              const existing = execFileSync("gh", ["issue", "list", "--state", "open", "--search", title, "--json", "title"], { encoding: "utf8" });
+              if (JSON.parse(existing).length > 0) {
+                console.log("Issue уже существует.");
+                return;
+              }
+
+              const body = `Обнаружены изменения в ELI API новее \`updatedAt\` (${registry.updatedAt}):\n\n${updates.join("\n")}\n\nПроверьте поправки и при необходимости обновите \`tax-registry.json\`.`;
+              execFileSync("gh", ["issue", "create", "--title", title, "--body", body], { stdio: "inherit" });
+            })();
+          '
