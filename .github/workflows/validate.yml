@@ -1,0 +1,21 @@
+name: Validate Tax Registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tax-registry.json'
+      - 'scripts/validate-registry.mjs'
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate JSON and date intervals
+        run: node scripts/validate-registry.mjs
