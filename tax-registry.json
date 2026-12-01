@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T08:00:00Z",
+  "description": "Polish JDG Statutory Tax Registry (2024-2027), reflecting Presidential veto of 27.11.2026 (druk nr 3293) and enacted druk nr 3137.",
+  "minWagePln": [
+    {
+      "id": "min-wage-2023-h1",
+      "validFrom": "2023-01-01",
+      "validTo": "2023-06-30",
+      "value": 3490,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2022 poz. 1952"
+    },
+    {
+      "id": "min-wage-2023-h2",
+      "validFrom": "2023-07-01",
+      "validTo": "2023-12-31",
+      "value": 3600,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2022 poz. 1952"
+    },
+    {
+      "id": "min-wage-2024-h1",
+      "validFrom": "2024-01-01",
+      "validTo": "2024-06-30",
+      "value": 4242,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2023 poz. 1893"
+    },
+    {
+      "id": "min-wage-2024-h2",
+      "validFrom": "2024-07-01",
+      "validTo": "2024-12-31",
+      "value": 4300,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2023 poz. 1893"
+    },
+    {
+      "id": "min-wage-2025",
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "value": 4666,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2024 poz. 1362"
+    },
+    {
+      "id": "min-wage-2026",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "value": 4806,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2025 poz. 1242"
+    },
+    {
+      "id": "min-wage-2027",
+      "validFrom": "2027-01-01",
+      "validTo": null,
+      "value": 4950,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2026 poz. 1213"
+    }
+  ],
+  "projectedAvgWagePln": [
+    {
+      "id": "avg-wage-2023",
+      "validFrom": "2023-01-01",
+      "validTo": "2023-12-31",
+      "value": 6935,
+      "status": "enacted",
+      "legalBasis": "M.P. 2022 poz. 1214"
+    },
+    {
+      "id": "avg-wage-2024",
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "value": 7824,
+      "status": "enacted",
+      "legalBasis": "M.P. 2023 poz. 1430"
+    },
+    {
+      "id": "avg-wage-2025",
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "value": 8673,
+      "status": "enacted",
+      "legalBasis": "M.P. 2024 poz. 1051"
+    },
+    {
+      "id": "avg-wage-2026",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "value": 9420,
+      "status": "enacted",
+      "legalBasis": "M.P. 2025 poz. 1192"
+    },
+    {
+      "id": "avg-wage-2027",
+      "validFrom": "2027-01-01",
+      "validTo": null,
+      "value": 10033,
+      "status": "enacted",
+      "legalBasis": "Ustawa budżetowa 2027"
+    }
+  ],
+  "minHealthBaseFactor": [
+    {
+      "id": "health-factor-2023",
+      "validFrom": "2023-02-01",
+      "validTo": "2024-01-31",
+      "value": 1.0,
+      "status": "enacted",
+      "legalBasis": "Art. 81 ust. 2d ustawy zdrowotnej"
+    },
+    {
+      "id": "health-factor-2024",
+      "validFrom": "2024-02-01",
+      "validTo": "2025-01-31",
+      "value": 1.0,
+      "status": "enacted",
+      "legalBasis": "Art. 81 ust. 2d ustawy zdrowotnej"
+    },
+    {
+      "id": "health-factor-2025",
+      "validFrom": "2025-02-01",
+      "validTo": "2026-01-31",
+      "value": 0.75,
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2024 poz. 1915 (75% min. wynagrodzenia = 314.96 zł/mies.)"
+    },
+    {
+      "id": "health-factor-2026-plus",
+      "validFrom": "2026-02-01",
+      "validTo": null,
+      "value": 1.0,
+      "status": "enacted",
+      "legalBasis": "Weto Prezydenta 27.11.2026 (druk nr 3293) — powrót do 100%"
+    }
+  ],
+  "liniowyHealthCapPln": [
+    {
+      "id": "lin-cap-2024",
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "value": 11600,
+      "status": "enacted",
+      "legalBasis": "M.P. 2023 poz. 1390"
+    },
+    {
+      "id": "lin-cap-2025",
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "value": 12900,
+      "status": "enacted",
+      "legalBasis": "M.P. 2024 poz. 1071"
+    },
+    {
+      "id": "lin-cap-2026",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "value": 14100,
+      "status": "enacted",
+      "legalBasis": "M.P. 2025 poz. 1221"
+    },
+    {
+      "id": "lin-cap-2027",
+      "validFrom": "2027-01-01",
+      "validTo": null,
+      "value": 15100,
+      "status": "enacted",
+      "legalBasis": "M.P. 2026 poz. 1163"
+    }
+  ],
+  "gusQ4EnterpriseWagePln": [
+    {
+      "id": "gus-q4-2024",
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "value": 7767.85,
+      "status": "enacted",
+      "legalBasis": "Obwieszczenie Prezesa GUS (IV kw. 2023)"
+    },
+    {
+      "id": "gus-q4-2025",
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "value": 8549.18,
+      "status": "enacted",
+      "legalBasis": "Obwieszczenie Prezesa GUS (IV kw. 2024)"
+    },
+    {
+      "id": "gus-q4-2026",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "value": 9228.64,
+      "status": "enacted",
+      "legalBasis": "Obwieszczenie Prezesa GUS (IV kw. 2025)"
+    },
+    {
+      "id": "gus-q4-2027",
+      "validFrom": "2027-01-01",
+      "validTo": null,
+      "value": 9228.64,
+      "status": "estimated",
+      "legalBasis": "Prognoza (do czasu publikacji GUS w styczniu 2027)",
+      "note": "Estimated until GUS Jan 2027 publication"
+    }
+  ],
+  "zus30xAnnualCapPln": [
+    {
+      "id": "zus30x-2024",
+      "validFrom": "2024-01-01",
+      "validTo": "2024-12-31",
+      "value": 234720,
+      "status": "enacted",
+      "legalBasis": "M.P. 2023 poz. 1340"
+    },
+    {
+      "id": "zus30x-2025",
+      "validFrom": "2025-01-01",
+      "validTo": "2025-12-31",
+      "value": 260190,
+      "status": "enacted",
+      "legalBasis": "M.P. 2024 poz. 1051"
+    },
+    {
+      "id": "zus30x-2026",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "value": 282600,
+      "status": "enacted",
+      "legalBasis": "M.P. 2025 poz. 1192"
+    },
+    {
+      "id": "zus30x-2027",
+      "validFrom": "2027-01-01",
+      "validTo": null,
+      "value": 300990,
+      "status": "enacted",
+      "legalBasis": "M.P. 2026 poz. 1098"
+    }
+  ],
+  "wypadkoweRate": [
+    {
+      "id": "wypadkowe-2023-2024",
+      "validFrom": "2023-04-01",
+      "validTo": "2024-03-31",
+      "value": 0.0167,
+      "status": "enacted",
+      "legalBasis": "Rok składkowy wypadkowy 01.04.2023–31.03.2024 (≤9 ubezpieczonych)"
+    },
+    {
+      "id": "wypadkowe-2024-plus",
+      "validFrom": "2024-04-01",
+      "validTo": null,
+      "value": 0.0167,
+      "status": "enacted",
+      "legalBasis": "Rok składkowy wypadkowy od 01.04.2024 (JDG ≤9 ubezpieczonych = 1.67%)"
+    }
+  ],
+  "fuelVatRateDefault": [
+    {
+      "id": "fuel-vat-2026-q1",
+      "validFrom": "2026-01-01",
+      "validTo": "2026-03-30",
+      "value": 0.23,
+      "status": "enacted",
+      "legalBasis": "Standardowa stawka VAT 23% (Art. 41 ust. 1 ustawy o VAT)"
+    },
+    {
+      "id": "fuel-vat-2026-cpn-1",
+      "validFrom": "2026-03-31",
+      "validTo": "2026-06-30",
+      "value": 0.08,
+      "status": "enacted",
+      "legalBasis": "Ceny Paliw Niżej I (CPN I — czasowe obniżenie VAT na benzynę i ON do 8%)"
+    },
+    {
+      "id": "fuel-vat-2026-summer",
+      "validFrom": "2026-07-01",
+      "validTo": "2026-08-16",
+      "value": 0.23,
+      "status": "enacted",
+      "legalBasis": "Standardowa stawka VAT 23% (przerwa między tarczami CPN)"
+    },
+    {
+      "id": "fuel-vat-2026-cpn-2",
+      "validFrom": "2026-08-17",
+      "validTo": "2026-08-31",
+      "value": 0.08,
+      "status": "enacted",
+      "legalBasis": "Ceny Paliw Niżej II (CPN II — czasowe obniżenie VAT na paliwa do 8%)"
+    },
+    {
+      "id": "fuel-vat-2026-sep",
+      "validFrom": "2026-09-01",
+      "validTo": "2026-10-02",
+      "value": 0.23,
+      "status": "enacted",
+      "legalBasis": "Standardowa stawka VAT 23%"
+    },
+    {
+      "id": "fuel-vat-2026-cpn-3",
+      "validFrom": "2026-10-03",
+      "validTo": "2026-12-31",
+      "value": 0.08,
+      "status": "enacted",
+      "legalBasis": "Ceny Paliw Niżej III (Dz.U. 2026 poz. 1288 — VAT 8% na benzynę i ON)"
+    },
+    {
+      "id": "fuel-vat-2027-plus",
+      "validFrom": "2027-01-01",
+      "validTo": null,
+      "value": 0.23,
+      "status": "enacted",
+      "legalBasis": "Standardowa stawka VAT 23% (do czasu ewentualnego przedłużenia CPN)"
+    }
+  ],
+  "zusRates": [
+    {
+      "id": "zus-rates-2024-plus",
+      "validFrom": "2023-01-01",
+      "validTo": null,
+      "value": {
+        "emerytalne": 0.1952,
+        "rentowe": 0.08,
+        "chorobowe": 0.0245,
+        "funduszPracy": 0.0245,
+        "defaultWypadkowe": 0.0167
+      },
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2026 poz. 1474 (Ustawa o systemie ubezpieczeń społecznych)"
+    }
+  ],
+  "skalaBrackets": [
+    {
+      "id": "skala-2024-plus",
+      "validFrom": "2024-01-01",
+      "validTo": null,
+      "value": {
+        "thresholdPln": 120000,
+        "lowerRate": 0.12,
+        "upperRate": 0.32,
+        "kwotaWolnaPln": 30000,
+        "taxReductionPln": 3600
+      },
+      "status": "enacted",
+      "legalBasis": "Art. 27 ustawy o PIT (Dz.U. 2026 poz. 592)"
+    }
+  ],
+  "daninaSolidarnosciowa": [
+    {
+      "id": "danina-2024-2026",
+      "validFrom": "2024-01-01",
+      "validTo": "2026-12-31",
+      "value": {
+        "thresholdPln": 1000000,
+        "rate": 0.04,
+        "includesIpBox": false
+      },
+      "status": "enacted",
+      "legalBasis": "Art. 30h ustawy o PIT"
+    },
+    {
+      "id": "danina-2027-plus",
+      "validFrom": "2027-01-01",
+      "validTo": null,
+      "value": {
+        "thresholdPln": 1000000,
+        "rate": 0.04,
+        "includesIpBox": true
+      },
+      "status": "enacted",
+      "legalBasis": "Druk nr 3137 (podpisana ustawa — IP Box w podstawie daniny od 2027)"
+    }
+  ],
+  "healthParams": [
+    {
+      "id": "health-params-2024-plus",
+      "validFrom": "2024-01-01",
+      "validTo": null,
+      "value": {
+        "skalaRate": 0.09,
+        "liniowyRate": 0.049,
+        "ryczaltRate": 0.09,
+        "ryczaltTier1LimitPln": 60000,
+        "ryczaltTier2LimitPln": 300000,
+        "ryczaltTier1Factor": 0.6,
+        "ryczaltTier2Factor": 1.0,
+        "ryczaltTier3Factor": 1.8,
+        "ryczaltHealthPitDeductionRatio": 0.5
+      },
+      "status": "enacted",
+      "legalBasis": "Ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych"
+    }
+  ],
+  "familyReliefs": [
+    {
+      "id": "family-reliefs-2024-plus",
+      "validFrom": "2024-01-01",
+      "validTo": null,
+      "value": {
+        "child1MonthlyPln": 92.67,
+        "child2MonthlyPln": 92.67,
+        "child3MonthlyPln": 166.67,
+        "child4PlusMonthlyPln": 225.0,
+        "oneChildCapJointPln": 112000,
+        "oneChildCapSinglePln": 56000,
+        "family4PlusExemptPln": 85528
+      },
+      "status": "enacted",
+      "legalBasis": "Art. 27f oraz Art. 21 ust. 1 pkt 153 ustawy o PIT"
+    }
+  ],
+  "statutoryConstants": [
+    {
+      "id": "constants-2024-plus",
+      "validFrom": "2024-01-01",
+      "validTo": null,
+      "value": {
+        "vatStandardRate": 0.23,
+        "carInputVatRatio": 0.5,
+        "preferencyjnyMinWageFactor": 0.3,
+        "duzyZusAvgWageFactor": 0.6,
+        "malyZusPlusRevenueLimitPln": 120000,
+        "malyZusPlusMinDays": 60,
+        "ipBoxRate": 0.05,
+        "liniowyRate": 0.19,
+        "amortizationThresholdPln": 10000,
+        "kst487AnnualRate": 0.3
+      },
+      "status": "enacted",
+      "legalBasis": "Dz.U. 2026 poz. 1263 (VAT) / Dz.U. 2026 poz. 592 (PIT)"
+    }
+  ],
+  "legalActs": [
+    {
+      "id": "act-pit",
+      "topic": "PIT",
+      "publisher": "DU",
+      "year": 2026,
+      "pos": 592,
+      "apiUrl": "https://api.sejm.gov.pl/eli/acts/DU/2026/592",
+      "eliUrl": "https://eli.gov.pl/eli/DU/2026/592/ogl",
+      "labelRu": "Закон о PIT (Dz.U. 2026 poz. 592)",
+      "labelPl": "Ustawa o PIT (Dz.U. 2026 poz. 592)"
+    },
+    {
+      "id": "act-vat",
+      "topic": "VAT",
+      "publisher": "DU",
+      "year": 2026,
+      "pos": 1263,
+      "apiUrl": "https://api.sejm.gov.pl/eli/acts/DU/2026/1263",
+      "eliUrl": "https://eli.gov.pl/eli/DU/2026/1263/ogl",
+      "labelRu": "Закон о VAT (Dz.U. 2026 poz. 1263)",
+      "labelPl": "Ustawa o VAT (Dz.U. 2026 poz. 1263)"
+    },
+    {
+      "id": "act-zus",
+      "topic": "ZUS",
+      "publisher": "DU",
+      "year": 2026,
+      "pos": 1474,
+      "apiUrl": "https://api.sejm.gov.pl/eli/acts/DU/2026/1474",
+      "eliUrl": "https://eli.gov.pl/eli/DU/2026/1474/ogl",
+      "labelRu": "Закон о системе ZUS (Dz.U. 2026 poz. 1474)",
+      "labelPl": "Ustawa o systemie ZUS (Dz.U. 2026 poz. 1474)"
+    },
+    {
+      "id": "act-health-cap",
+      "topic": "HEALTH_CAP",
+      "publisher": "MP",
+      "year": 2026,
+      "pos": 1163,
+      "apiUrl": "https://api.sejm.gov.pl/eli/acts/MP/2026/1163",
+      "eliUrl": "https://eli.gov.pl/eli/MP/2026/1163/ogl",
+      "labelRu": "Лимит Składka zdrowotna Liniowy 2027 (M.P. 2026 poz. 1163)",
+      "labelPl": "Limit składki zdrowotnej Liniowy 2027 (M.P. 2026 poz. 1163)"
+    }
+  ]
+}
