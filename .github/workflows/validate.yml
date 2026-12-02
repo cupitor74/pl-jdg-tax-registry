@@ -6,8 +6,10 @@ on:
     paths:
       - 'tax-registry.json'
       - 'scripts/validate-registry.mjs'
+      - '.github/workflows/validate.yml'
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 jobs:
   validate:
